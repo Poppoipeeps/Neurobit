@@ -1,7 +1,7 @@
  const doc=[
     {
       "_id": "1",
-      "email":"22je0708@iitism.ac.in",
+      "email":"johnDoe@gmail.com",
       "name": "Dr. John Doe",
       "specialty": "Cardiologist",
       "experience": 10,
@@ -15,7 +15,7 @@
     {
       "_id": "2",
       "name": "Dr. Jane Smith",
-      "email":"22je0708@iitism.ac.in",
+      "email":"smithJane@gmail.com",
       "specialty": "Pediatrician",
       "experience": 8,
       "imgURL": "./doc1F.jpg",
@@ -28,7 +28,7 @@
     {
       "_id": "3",
       "name": "Dr. Michael Johnson",
-      "email":"22je0708@iitism.ac.in",
+      "email":"mcJohn@gmail.com",
       "specialty": "Orthopedic Surgeon",
       "experience": 12,
       "imgURL": "./doc2M.jpg",
@@ -41,7 +41,7 @@
     {
       "_id": "4",
       "name": "Dr. Emily Williams",
-      "email":"22je0708@iitism.ac.in",
+      "email":"emilywills@gmail.com",
       "specialty": "Dermatologist",
       "experience": 9,
       "imgURL": "./doc2F.jpg",
@@ -54,7 +54,7 @@
     {
       "_id": "5",
       "name": "Dr. Robert Davis",
-      "email":"22je0708@iitism.ac.in",
+      "email":"robsDvs2121@gmail.com",
       "specialty": "Orthopedic Surgeon",
       "imgURL": "./doc3M.jpg",
       "experience": 11,
@@ -67,7 +67,7 @@
     {
       "_id": "6",
       "name": "Dr. Maria Garcia",
-      "email":"22je0708@iitism.ac.in",
+      "email":"merrieaGars@gmail.com",
       "imgURL": "./doc3F.jpg",
       "specialty": "Neurologist",
       "experience": 7,
@@ -80,7 +80,7 @@
     {
       "_id": "7",
       "name": "Dr. Christopher Lee",
-      "email":"22je0708@iitism.ac.in",
+      "email":"chrislee2001@gmail.com",
       "specialty": "Dermatologist",
       "experience": 14,
       "imgURL": "./doc4M.jpg",
@@ -93,7 +93,7 @@
     {
       "_id": "8",
       "name": "Dr. Jennifer Brown",
-      "email":"22je0708@iitism.ac.in",
+      "email":"jennybrowny112@gmail.com",
       "specialty": "Psychiatrist",
       "experience": 10,
       "imgURL": "./doc4F.jpg",
@@ -106,7 +106,7 @@
     {
       "_id": "9",
       "name": "Dr. Richard Taylor",
-      "email":"22je0708@iitism.ac.in",
+      "email":"tailorRichhie@gmail.com",
       "specialty": "General Practitioner",
       "experience": 15,
       "imgURL": "./doc5M.jpg",
