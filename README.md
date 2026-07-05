@@ -4,8 +4,8 @@ Neurobit is a full-stack healthcare appointment booking platform where users can
 
 ## 👨‍💻 Developed By
 
-**Sohan Roy Chowdhury (SRC)**  
-- 🎓 B.Tech CSE, IIT (ISM) Dhanbad (Batch of 2027)  
+**Prathyush P**  
+- 🎓 B.Tech CSE, IIT (ISM) Dhanbad (Batch of 2028)  
 
 ## 🚀 Features
 
